@@ -6,8 +6,8 @@ Dane Weber got this wiki started. He graduated in 2003, possessed the Wallflower
 
 Timeline
 
-| Start | End | Who | Where or how acquired | Where left or how lost |
-| ----- | --- | --- | --------------------- | ---------------------- |
-| ? | May 1, 2004 | Sarah Hibl and/or Bill Erwin | ? | Lent to Dane Weber |
-| May 1, 2004 | May 2, 2004 | Dane Weber | Borrowed from Sarah Hibl and/or Bill Erwin | Returned to Sarah Hibl and/or Bill Erwin |
-| May 2, 2004  | ? | Sarah Hibl and/or Bill Erwin | Dane Weber returned it | ? |
+| Start | End | Who | Where or how acquired | Where left or how lost | Link |
+| ----- | --- | --- | --------------------- | ---------------------- | ---- |
+| ? | May 1, 2004 | Sarah Hibl and/or Bill Erwin | ? | Lent to Dane Weber | ? |
+| May 1, 2004 | May 2, 2004 | Dane Weber | Borrowed from Sarah Hibl and/or Bill Erwin | Returned to Sarah Hibl and/or Bill Erwin | [[2004 Sprint Formal]]
+| May 2, 2004  | ? | Sarah Hibl and/or Bill Erwin | Dane Weber returned it | ? | ? |
