@@ -1,4 +1,5 @@
 Grapevine about 2004 Spring Formal Appearance
+
 Facebook Note: <https://www.facebook.com/notes/christendom-wallflower/grapevine-about-2004-spring-formal-appearance/703633286445845>
 
 Dane Weber ('03) made an appearance at the Spring Formal (May 1, 2004) chained to the elusive Wallflower (formally the property of one Matthew Cuddeback, or so the tale goes). After being mobbed by onlookers, and then assuring a few over-eager students that the chains were well attached to both him and the plexiglass encased Wallflower, Dane managed to get in a couple dances with his date, as well as with a few real women. He complained about the Wallflower being "like a ball and chain" on their first date, but that isn't entirely her fault. She did remain by his side the entire time, and together they made a discreet exit around 12:30am. Dane was very closed-mouth about the whole affair, and somehow returned to formal without his date in order to drive four ladies back to campus. This major appearance of the Wallflower has renewed interest across campus. Dane was surprised at the number of students who asked, "What is that picture and why are you chained to it?"
