@@ -4,7 +4,7 @@ Please, just start adding pages, stories, and photos. We can worry about organiz
 
 Dane Weber got this wiki started. He graduated in 2003, possessed the Wallflower for a time, and famously made appearances at Christendom events with the Wallflower chained to himself.
 
-Timeline
+## Timeline
 
 | Start | End | Who | Where or how acquired | Where left or how lost | Link |
 | ----- | --- | --- | --------------------- | ---------------------- | ---- |
