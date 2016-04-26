@@ -1,1 +1,11 @@
 Welcome to the Wallflower wiki!
+
+Please, just start adding pages, stories, and photos. We can worry about organization once we've got something to organize.
+
+Dane Weber got this wiki started. He graduated in 2003, possessed the Wallflower for a time, and famously made appearances at Christendom events with the Wallflower chained to himself.
+
+Timeline
+
+| Start | End | Who | Where or how acquired | Where left or how lost |
+| ----- | --- | --- | --------------------- | ---------------------- |
+| May 1, 2004 | May 2, 2004 | Dane Weber | Borrowed from Sarah Hibl and/or Bill Erwin | Returned to Sarah Hibl and/or Bill Erwin |
