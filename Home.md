@@ -8,4 +8,6 @@ Timeline
 
 | Start | End | Who | Where or how acquired | Where left or how lost |
 | ----- | --- | --- | --------------------- | ---------------------- |
+| ? | May 1, 2004 | Sarah Hibl and/or Bill Erwin | ? | Lent to Dane Weber |
 | May 1, 2004 | May 2, 2004 | Dane Weber | Borrowed from Sarah Hibl and/or Bill Erwin | Returned to Sarah Hibl and/or Bill Erwin |
+| May 2, 2004  | ? | Sarah Hibl and/or Bill Erwin | Dane Weber returned it | ? |
